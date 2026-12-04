@@ -16,7 +16,7 @@ cwts-leiden,openalex_2026aug,104,1342441115914
 cwts-leiden,openalex_2026aug_classification,17,3063591149
 cwts-leiden,openalex_2026aug_core,2,4192998716
 ds-open-datasets,datacite,3,939657347484
-ds-open-datasets,make_data_count,2,706818261
+ds-open-datasets,make_data_count,2,731642285
 ds-open-datasets,orcid,4,492136841411
 insyspo,projectdb_ciaam,58,10853145768
 insyspo,projectdb_cwts_summer_school_2023,1,76542945728
@@ -65,6 +65,7 @@ sos-datasources,opencitations,1,51616399524
 sos-datasources,openeditors,1,202384204
 sos-datasources,pkp,2,47834685
 sos-datasources,ror,1,52082975
+sos-datasources,thoth,1,61760264
 sos-datasources,truthtables,3,282495150572
 subugoe-collaborative,cr_history,7,837471991946
 subugoe-collaborative,cr_instant,1,736897194838
