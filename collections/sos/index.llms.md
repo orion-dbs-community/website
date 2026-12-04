@@ -160,6 +160,10 @@ Documentation of data ingest: <https://codeberg.org/TwoBirds/metadata_ingest#ror
 
 **Created:** Jul 31, 2025 20:49 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=ror&page=dataset)
 
+## thoth
+
+**Created:** Nov 27, 2026 19:40 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=thoth&page=dataset)
+
 ## truthtables
 
 Description
