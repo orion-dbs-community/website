@@ -48,6 +48,10 @@ OpenAlex snapshot 2026-09-23, relational model
 
 **Created:** Oct 08, 2026 00:03 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=multiobs&p=multiobs&d=publicdb_openalex_2026_09_rm&page=dataset)
 
+## publicdb_openalex_2026_10_rm
+
+**Created:** Dec 04, 2026 11:54 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=multiobs&p=multiobs&d=publicdb_openalex_2026_10_rm&page=dataset)
+
 ## publicdb_redalyc_2025_12
 
 Description
