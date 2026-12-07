@@ -6,11 +6,11 @@ BigQuery Projects
 
 Datasets
 
-86
+85
 
 Total Size
 
-34 919 GB
+32 270 GB
 
 The community currently brings together datasets from the following contributing projects:
 

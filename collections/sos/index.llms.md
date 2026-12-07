@@ -16,16 +16,6 @@ Documentation of data ingest: <https://codeberg.org/TwoBirds/metadata_ingest#arx
 
 **Created:** Aug 29, 2026 14:54 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=arxiv&page=dataset)
 
-## backup
-
-Description
-
-Archived versions of data snapshots in use for specific projects.
-
-Currently contains dated snapshots of Crossref and OpenAlex originally made available by SUB Göttingen.
-
-**Created:** Apr 08, 2025 09:58 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=backup&page=dataset)
-
 ## butler_apcs
 
 Description
@@ -161,6 +151,14 @@ Documentation of data ingest: <https://codeberg.org/TwoBirds/metadata_ingest#ror
 **Created:** Jul 31, 2025 20:49 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=ror&page=dataset)
 
 ## thoth
+
+Description
+
+Data snapshot of Thoth metadata.
+
+Full ROR dataset
+
+Documentation of data ingest: <https://codeberg.org/TwoBirds/metadata_ingest#thoth>
 
 **Created:** Nov 27, 2026 19:40 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=thoth&page=dataset)
 
