@@ -15,7 +15,7 @@ cwts-leiden,openalex_2025aug_core,2,2365164969
 cwts-leiden,openalex_2026aug,104,1342441115914
 cwts-leiden,openalex_2026aug_classification,17,3063591149
 cwts-leiden,openalex_2026aug_core,2,4192998716
-ds-open-datasets,datacite,3,939657347484
+ds-open-datasets,datacite,3,941867562886
 ds-open-datasets,make_data_count,2,731642285
 ds-open-datasets,orcid,4,492136841411
 insyspo,projectdb_ciaam,58,10853145768
@@ -52,7 +52,6 @@ openaire-graph,oag_v10_6_0,9,1943894842053
 openaire-graph,oag_v10_6_0_additional,1,25725390
 openaire-graph,oag_v9_0_1,9,1825188170737
 sos-datasources,arxiv,1,4750815365
-sos-datasources,backup,9,2762335669585
 sos-datasources,butler_apcs,2,11413543
 sos-datasources,comet,7,22849858138
 sos-datasources,crossref,5,396791902
@@ -60,7 +59,7 @@ sos-datasources,datacite,2,438741787664
 sos-datasources,doaj,3,71022597
 sos-datasources,goa,8,37548365
 sos-datasources,make_data_count,1,2752577867
-sos-datasources,openaire,38,1694668155127
+sos-datasources,openaire,37,1610072599877
 sos-datasources,openapc,1,58059561
 sos-datasources,opencitations,1,51616399524
 sos-datasources,openeditors,1,202384204
