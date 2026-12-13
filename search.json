@@ -585,7 +585,7 @@
     "href": "collections/sos/index.html#thoth",
     "title": "Sesame Open Science",
     "section": "thoth",
-    "text": "thoth\nDescriptionData snapshot of Thoth metadata.\nFull ROR dataset\nDocumentation of data ingest: https://codeberg.org/TwoBirds/metadata_ingest#thoth\nCreated: Nov 27, 2026 19:40 | Location: US | View in BigQuery Console"
+    "text": "thoth\nDescriptionData snapshot of Thoth metadata.\nDocumentation of data ingest: https://codeberg.org/TwoBirds/metadata_ingest#thoth\nCreated: Nov 27, 2026 19:40 | Location: US | View in BigQuery Console"
   },
   {
     "objectID": "collections/sos/index.html#truthtables",

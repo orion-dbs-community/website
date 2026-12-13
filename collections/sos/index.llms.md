@@ -156,8 +156,6 @@ Description
 
 Data snapshot of Thoth metadata.
 
-Full ROR dataset
-
 Documentation of data ingest: <https://codeberg.org/TwoBirds/metadata_ingest#thoth>
 
 **Created:** Nov 27, 2026 19:40 \| **Location:** US \| [View in BigQuery Console](https://console.cloud.google.com/bigquery?project=sos-datasources&p=sos-datasources&d=thoth&page=dataset)
