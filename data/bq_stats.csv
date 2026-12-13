@@ -56,14 +56,14 @@ sos-datasources,butler_apcs,2,11413543
 sos-datasources,comet,7,22849858138
 sos-datasources,crossref,5,396791902
 sos-datasources,datacite,2,438741787664
-sos-datasources,doaj,3,71022597
+sos-datasources,doaj,3,71215923
 sos-datasources,goa,8,37548365
 sos-datasources,make_data_count,1,2752577867
 sos-datasources,openaire,39,1705131789456
 sos-datasources,openapc,1,58059561
 sos-datasources,opencitations,1,51616399524
 sos-datasources,openeditors,1,202384204
-sos-datasources,pkp,2,47834685
+sos-datasources,pkp,3,72322170
 sos-datasources,ror,1,52082975
 sos-datasources,thoth,1,61760264
 sos-datasources,truthtables,3,282495150572
